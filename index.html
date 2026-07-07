@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Francis Osei Tutu Afrifa | Atmospheric Scientist</title>
+<meta name="description" content="Francis Osei Tutu Afrifa is an atmospheric scientist studying cold-season convection embedded in winter storms, orographic precipitation, and climate extremes. PhD candidate, University of Wyoming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #101b24;
+    --paper: #f4f7f8;
+    --slate: #35586c;
+    --teal: #3d9496;
+    --amber: #d9a03f;
+    --line: #d3dce0;
+    --muted: #5b6d78;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation: none !important; transition: none !important; }
+  }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  a { color: var(--slate); text-decoration-color: var(--teal); text-underline-offset: 3px; }
+  a:hover { color: var(--teal); }
+  a:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+  .mono { font-family: 'IBM Plex Mono', monospace; }
+
+  /* ---------- Nav ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.9rem 5vw;
+    background: rgba(244,247,248,0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .brand {
+    font-family: 'Archivo', sans-serif; font-weight: 800;
+    font-size: 0.95rem; letter-spacing: 0.02em;
+    color: var(--ink); text-decoration: none;
+  }
+  nav .links a {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.78rem; letter-spacing: 0.04em;
+    color: var(--slate); text-decoration: none;
+    margin-left: 1.4rem;
+  }
+  nav .links a:hover { color: var(--teal); }
+
+  /* ---------- Hero ---------- */
+  header.hero {
+    position: relative;
+    padding: 6.5rem 5vw 5rem;
+    background: var(--ink);
+    color: var(--paper);
+    overflow: hidden;
+  }
+  header.hero svg.transect {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    opacity: 0.55;
+  }
+  .hero-inner { position: relative; max-width: 880px; }
+  .hero-eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem; letter-spacing: 0.12em;
+    color: var(--teal); text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  h1 {
+    font-family: 'Archivo', sans-serif; font-weight: 800;
+    font-size: clamp(2.2rem, 5.5vw, 4rem);
+    line-height: 1.05; letter-spacing: -0.015em;
+    margin-bottom: 1.4rem;
+  }
+  .hero-thesis {
+    font-size: clamp(1.05rem, 2vw, 1.3rem);
+    max-width: 640px; color: #cdd9df;
+    margin-bottom: 2rem;
+  }
+  .hero-thesis em { color: var(--paper); font-style: italic; }
+  .hero-meta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.78rem; color: #8fa3ad;
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem;
+  }
+  .hero-meta span::before { content: "/ "; color: var(--teal); }
+  .hero-links { margin-top: 2.2rem; display: flex; flex-wrap: wrap; gap: 0.8rem; }
+  .hero-links a {
+    font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem;
+    color: var(--paper); text-decoration: none;
+    border: 1px solid #3a4c58; border-radius: 3px;
+    padding: 0.5rem 1rem;
+  }
+  .hero-links a:hover { border-color: var(--teal); color: var(--teal); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 4.5rem 5vw; max-width: 1040px; margin: 0 auto; }
+  .section-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 0.6rem;
+  }
+  h2 {
+    font-family: 'Archivo', sans-serif; font-weight: 700;
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    margin-bottom: 1.8rem; letter-spacing: -0.01em;
+  }
+  h3 {
+    font-family: 'Archivo', sans-serif; font-weight: 600;
+    font-size: 1.08rem; margin-bottom: 0.5rem;
+  }
+
+  /* ---------- Research ---------- */
+  .research-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .research-card {
+    border: 1px solid var(--line); border-radius: 4px;
+    padding: 1.6rem; background: #fff;
+    border-top: 3px solid var(--teal);
+  }
+  .research-card .tag {
+    font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem;
+    letter-spacing: 0.08em; color: var(--muted);
+    display: block; margin-bottom: 0.8rem;
+  }
+  .research-card p { font-size: 0.95rem; color: #33434d; }
+
+  /* ---------- Publications ---------- */
+  .pub-list { list-style: none; }
+  .pub-list li {
+    padding: 1.2rem 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.97rem;
+  }
+  .pub-list li:first-child { border-top: 1px solid var(--line); }
+  .pub-year {
+    font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem;
+    color: var(--amber); margin-right: 0.6rem;
+  }
+  .pub-list .me { font-weight: 600; }
+  .pub-list .journal { font-style: italic; }
+  .pub-note {
+    font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem;
+    color: var(--muted); margin-top: 1rem;
+  }
+
+  /* ---------- Now ---------- */
+  .now-block {
+    background: #fff; border: 1px solid var(--line); border-radius: 4px;
+    padding: 1.8rem; border-left: 3px solid var(--amber);
+  }
+  .now-block p + p { margin-top: 0.8rem; }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--ink); color: #8fa3ad;
+    padding: 3.5rem 5vw;
+  }
+  footer .foot-inner { max-width: 1040px; margin: 0 auto; }
+  footer h2 { color: var(--paper); }
+  footer a { color: var(--paper); text-decoration-color: var(--teal); }
+  footer .contact-line { margin-bottom: 0.4rem; font-size: 0.95rem; }
+  footer .fine {
+    font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem;
+    margin-top: 2.5rem; color: #5b6d78;
+  }
+
+  @media (max-width: 620px) {
+    nav .links a { margin-left: 0.9rem; }
+    section { padding: 3rem 6vw; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="brand" href="#top">F.O.T. AFRIFA</a>
+  <div class="links">
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#now">Now</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <!-- Stylized time-height radar transect: layered stratiform bands with embedded convective turrets -->
+  <svg class="transect" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="strat" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#1c3340"/>
+        <stop offset="100%" stop-color="#101b24"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="420" fill="url(#strat)"/>
+    <!-- stratiform cloud layers -->
+    <path d="M0,300 C150,290 280,305 420,295 C560,285 700,300 850,292 C1000,284 1100,296 1200,290 L1200,420 L0,420 Z" fill="#1e3a49" opacity="0.7"/>
+    <path d="M0,330 C180,322 340,336 520,328 C700,320 880,334 1200,326 L1200,420 L0,420 Z" fill="#254555" opacity="0.7"/>
+    <!-- embedded convective turrets rising from the stratiform deck -->
+    <path d="M180,300 C185,250 200,215 215,200 C230,215 245,255 250,300 Z" fill="#2d6b74" opacity="0.85"/>
+    <path d="M205,300 C208,268 215,245 222,238 C230,246 236,270 240,300 Z" fill="#3d9496" opacity="0.8"/>
+    <path d="M560,292 C568,225 585,175 605,155 C625,178 640,230 648,292 Z" fill="#2d6b74" opacity="0.85"/>
+    <path d="M590,292 C595,245 603,210 612,198 C621,212 628,250 632,292 Z" fill="#3d9496" opacity="0.8"/>
+    <path d="M608,292 C611,262 615,242 620,235 C625,243 629,265 631,292 Z" fill="#d9a03f" opacity="0.55"/>
+    <path d="M920,290 C926,240 938,205 950,192 C962,207 973,245 978,290 Z" fill="#2d6b74" opacity="0.85"/>
+    <path d="M940,290 C944,258 949,236 955,228 C961,238 966,262 969,290 Z" fill="#3d9496" opacity="0.8"/>
+    <!-- terrain profile along the bottom -->
+    <path d="M0,420 L0,392 L90,378 L170,388 L260,362 L340,380 L430,352 L520,372 L610,344 L700,368 L800,350 L890,374 L980,356 L1080,380 L1200,366 L1200,420 Z" fill="#0a1218"/>
+    <!-- height axis ticks -->
+    <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#4d6472">
+      <text x="14" y="160">6 km</text>
+      <text x="14" y="240">4 km</text>
+      <text x="14" y="320">2 km</text>
+    </g>
+  </svg>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow">Atmospheric Science &middot; Mesoscale Meteorology &middot; Climate Extremes</p>
+    <h1>Francis Osei Tutu Afrifa</h1>
+    <p class="hero-thesis">I study the convection that hides inside winter storms: how convective cells embedded in stratiform clouds form over mountains, and what they do to snowfall. I work at the seam between <em>convection-permitting models</em> and <em>multi-platform radar observations</em>.</p>
+    <div class="hero-meta">
+      <span>PhD candidate, University of Wyoming</span>
+      <span>Advisor: Bart Geerts</span>
+      <span>Laramie, WY</span>
+    </div>
+    <div class="hero-links">
+      <a href="https://scholar.google.com/citations?user=NWo4jjUAAAAJ&hl=en">Google Scholar</a>
+      <a href="https://github.com/OT-Afrifa">GitHub</a>
+      <a href="mailto:fafrifa@uwyo.edu">Email</a>
+      <a href="cv.pdf">CV (PDF)</a>
+    </div>
+  </div>
+</header>
+
+<section id="research">
+  <p class="section-label">Research</p>
+  <h2>Three threads, one question: where does precipitation actually come from?</h2>
+  <div class="research-grid">
+    <article class="research-card">
+      <span class="tag">WRF 2.7 km &rarr; 100 m LES &middot; SNOWIE &middot; X-band + W-band radar</span>
+      <h3>Cold-season convection in stratiform clouds (CESC)</h3>
+      <p>My dissertation. Winter orographic clouds are usually treated as stratiform, but convective cells embedded within or emergent from them can dominate local snowfall. I built a detection algorithm for these cells, traced their evolution in a model hierarchy from 2.7 km convection-permitting WRF down to 100 m large-eddy simulation, and validated against Doppler-on-Wheels, Wyoming King Air W-band radar, and radiosonde observations from the SNOWIE campaign over the Idaho mountains. Two first-author papers in Monthly Weather Review so far; the seasonal climatology and its synoptic controls are in preparation.</p>
+    </article>
+    <article class="research-card">
+      <span class="tag">GeoMIP &middot; CMIP6 &middot; ETCCDI indices &middot; multi-model ensembles</span>
+      <h3>Climate extremes under stratospheric aerosol injection</h3>
+      <p>At Reflective, I built an open multi-model workflow quantifying how Northern Hemisphere mid-latitude winter extremes respond under the G6-1.5K-SAI and G6-1.5K-HiLLA GeoMIP scenarios, separating the fingerprints of warming, intervention, and their combination across CESM2-WACCM, UKESM1-1, MIROC-ES2H, and E3SMv3. The work feeds a public database of SAI uncertainties, including the extratropical circulation response.</p>
+    </article>
+    <article class="research-card">
+      <span class="tag">CMIP6 SSPs &middot; SPI, RAI &middot; Guinea Coast, Savanna, Sahel</span>
+      <h3>West African hydroclimate and flood risk</h3>
+      <p>Before and alongside the PhD: quantifying heavy-precipitation-induced flood risk across West African climate zones with multiple precipitation indices and CMIP6 projections, and characterizing the drivers of the Little Dry Season over the Guinea Coast. Published in Scientific African and Meteorological Applications with collaborators at KNUST.</p>
+    </article>
+  </div>
+</section>
+
+<section id="publications">
+  <p class="section-label">Publications</p>
+  <h2>Peer-reviewed work</h2>
+  <ul class="pub-list">
+    <li><span class="pub-year">2026</span><span class="me">Afrifa, F. O.</span>, Geerts, B., Xue, L., Chen, S., Hohman, C., Grasmick, C., et al. A Case Study of Cold-Season Emergent Orographic Convection and Its Impact on Precipitation. Part II: High-Resolution LES Analysis of Convective Cell Evolution and Precipitation Processes. <span class="journal">Monthly Weather Review</span>, 154(6), 1269&ndash;1290. <a href="https://doi.org/10.1175/MWR-D-25-0157.1">doi:10.1175/MWR-D-25-0157.1</a></li>
+    <li><span class="pub-year">2026</span>Zaremba, T. J., McMurdie, L. A., Blossey, P. N., Rauber, R. M., Xue, L., Geerts, B., et al., incl. <span class="me">Afrifa, F. O.</span> Dominant modes of terrain-tied vertical motion variability over the Payette River Basin of Idaho: Results from SNOWIE. <span class="journal">Journal of Applied Meteorology and Climatology</span>. <a href="https://doi.org/10.1175/JAMC-D-25-0148.1">doi:10.1175/JAMC-D-25-0148.1</a></li>
+    <li><span class="pub-year">2026</span>Butler, M., Khan, A., <span class="me">Afrifa, F. O. T.</span>, Hu, Y., &amp; Taylor, D. Multilayer networks characterize human-mobility patterns by industry sector for the 2021 Texas winter storm. <span class="journal">npj Complexity</span>, 3(1), 15. <a href="https://doi.org/10.1038/s44260-026-00076-0">doi:10.1038/s44260-026-00076-0</a></li>
+    <li><span class="pub-year">2025</span><span class="me">Afrifa, F. O.</span>, Geerts, B., Xue, L., Chen, S., Hohman, C., Grasmick, C., et al. A Case Study of Cold-Season Emergent Orographic Convection and Its Impact on Precipitation. Part I: Mesoscale Analysis. <span class="journal">Monthly Weather Review</span>, 153(10), 2229&ndash;2250. <a href="https://doi.org/10.1175/MWR-D-24-0241.1">doi:10.1175/MWR-D-24-0241.1</a></li>
+    <li><span class="pub-year">2025</span>Aryee, J. N. A., Quagraine, K. T., Davies, P., <span class="me">Afrifa, F. O. T.</span>, Agyapong, G., Annor, E. G., et al. Spatial and Temporal Rainfall Patterns in the Little Dry Season Over the Guinea Coast. <span class="journal">Meteorological Applications</span>, 32(6), e70125. <a href="https://doi.org/10.1002/met.70125">doi:10.1002/met.70125</a></li>
+    <li><span class="pub-year">2024</span>Aryee, J. N. A., <span class="me">Afrifa, F. O. T.</span>, Agyapong, K. H., Frimpong, N. G., Quagraine, K. T., &amp; Davies, P. Quantifying climatic heavy-precipitation-induced floods in West Africa using multiple precipitation indices. <span class="journal">Scientific African</span>, 25, e02309. <a href="https://doi.org/10.1016/j.sciaf.2024.e02309">doi:10.1016/j.sciaf.2024.e02309</a></li>
+  </ul>
+  <p class="pub-note">In preparation: two papers on the CESC detection algorithm and its two-season climatology over the interior Pacific Northwest (with Geerts, Xue, and Kukulies). Reviewer for AMS Weather and Forecasting, JAMC, and Copernicus EGUsphere.</p>
+</section>
+
+<section id="now">
+  <p class="section-label">Now</p>
+  <h2>What I'm working on</h2>
+  <div class="now-block">
+    <p>Summer 2026: research intern at Reflective, building the open-science workflow for winter extremes under stratospheric aerosol injection scenarios (Track A, SAI Uncertainty Database).</p>
+    <p>Fall 2026: defending my dissertation on cold-season convection embedded within stratiform clouds, and finishing the two-part CESC climatology papers for submission to Monthly Weather Review.</p>
+    <p>I'm on the job market for postdoctoral and research scientist positions starting late 2026 or early 2027, in mesoscale and cloud-process modeling, climate extremes, and winter precipitation.</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="foot-inner">
+    <p class="section-label">Contact</p>
+    <h2>Get in touch</h2>
+    <p class="contact-line">Academic: <a href="mailto:fafrifa@uwyo.edu">fafrifa@uwyo.edu</a></p>
+    <p class="contact-line">Personal: <a href="mailto:francis.ot.afrifa@gmail.com">francis.ot.afrifa@gmail.com</a></p>
+    <p class="contact-line">Code: <a href="https://github.com/OT-Afrifa">github.com/OT-Afrifa</a></p>
+    <p class="contact-line">Papers: <a href="https://scholar.google.com/citations?user=NWo4jjUAAAAJ&hl=en">Google Scholar</a></p>
+    <p class="fine">Department of Atmospheric Science, University of Wyoming, Laramie, WY. Hero graphic: stylized time-height radar transect of convective turrets embedded in a stratiform deck over terrain, the subject of my dissertation.</p>
+  </div>
+</footer>
+
+</body>
+</html>
